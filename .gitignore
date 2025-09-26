@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Redis dump files (agar local hai)
+dump.rdb
+
+# MongoDB local database folder (agar local)
+data/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# npm package lock (optional, but usually commit lock file)
+package-lock.json
+
+# Temporary files
+tmp/
